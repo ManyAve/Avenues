@@ -25,6 +25,8 @@ To use a Chromium that is already installed instead, point `AVENUE_CHROMIUM` at 
 
 ## Checks
 
+A pull request merges only with proof Zack signed off, through `bun run land <pr>` ([docs/proof.md](docs/proof.md)).
+
 There is no CI. Run these locally before opening a pull request. `bun run check` renders every story in
 a real browser, so it needs Chromium installed first (`bunx playwright install chromium`, see Setup);
 without it, the story step stops with Playwright's "install" message, which is not a failing story.

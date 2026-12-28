@@ -48,6 +48,7 @@
     "lint": "oxlint --deny-warnings",
     "check:story-coverage": "bun scripts/check-story-coverage.ts",
     "test:scripts": "bun test scripts",
+    "land": "bun scripts/land.ts",
     "test:stories": "vitest run",
     "tokens:compare": "bun scripts/compare-tokens.ts",
     "tokens:native": "bun scripts/native-tokens.ts",
