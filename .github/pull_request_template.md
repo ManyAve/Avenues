@@ -4,18 +4,20 @@
 
 ## Proof
 
+<!-- The real thing running, never mocked. For each step: what you did (click, command, request), then what came back.
+Prefer video. Tests, lint and checks are not proof. -->
+
 ### Before
 
-<!-- What happened on main, from the same steps as After: the result you saw, with a video, or pictures if nothing
-moves. For something that didn't exist, start with "New:". -->
+<!-- The steps on main. For something that didn't exist, start with "New:". -->
 
 ### After
 
-<!-- The same steps with this change. "Tests pass" is not proof: show the result the person relies on. -->
+<!-- The same steps with this change. -->
 
 ### Not checked
 
-<!-- What you didn't check or simulated, or "Nothing". -->
+<!-- What you didn't check or couldn't show for real, or "Nothing". -->
 
 ## Sign-off
 
