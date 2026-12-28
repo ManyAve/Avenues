@@ -40,10 +40,10 @@ export const proofProblems = (body: string, files: ReadonlyArray<string>): Reado
   ]
   if (changesScreens(files)) {
     if (before !== "" && !before.startsWith("New:") && !VISUAL.test(before)) {
-      missing.push("### Before needs a picture, a video or a proof page link: this changes a screen.")
+      missing.push("### Before needs a video, or pictures if nothing moves: this changes a screen.")
     }
     if (after !== "" && !VISUAL.test(after)) {
-      missing.push("### After needs a picture, a video or a proof page link: this changes a screen.")
+      missing.push("### After needs a video, or pictures if nothing moves: this changes a screen.")
     }
   }
   return missing.filter((problem) => problem !== "")

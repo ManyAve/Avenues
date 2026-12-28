@@ -6,8 +6,8 @@
 
 ### Before
 
-<!-- What happened on main, from the same steps as After: the result you saw, plus pictures or a proof page link when a
-screen changes. For something that didn't exist, start with "New:". -->
+<!-- What happened on main, from the same steps as After: the result you saw, with a video, or pictures if nothing
+moves. For something that didn't exist, start with "New:". -->
 
 ### After
 
