@@ -5,7 +5,7 @@
 ## Proof
 
 <!-- The real thing running, never mocked. For each step: what you did (click, command, request), then what came back.
-Prefer video. Tests, lint and checks are not proof. -->
+Prefer video, good enough to publish as a tutorial. Tests, lint and checks are not proof. -->
 
 ### Before
 
